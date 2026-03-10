@@ -1,12 +1,60 @@
-# React + Vite
+# Paste App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Paste Management Web App** built using **React** and **Tailwind CSS** that allows users to create, edit, view, delete, copy, and share text pastes. The app stores all pastes in the browser using **Local Storage**, so your data persists even after refreshing the page.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+* Create new text pastes
+* Edit existing pastes
+* View full paste content
+* Delete pastes
+* Copy paste content to clipboard
+* Share paste links
+* Search pastes
+* Data persistence using **Local Storage**
+* Clean and responsive **Dark UI with Tailwind CSS**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+* **React.js** – Frontend framework
+* **Tailwind CSS** – Styling
+* **Local Storage API** – Data persistence
+* **React Router** – Navigation between pages
+
+---
+
+## Pages
+
+### Home
+
+Create a new paste by entering:
+
+* **Title**
+* **Content**
+
+Click **Create My Paste** to save it.
+
+### Pastes
+
+Displays all saved pastes with options to:
+
+* Edit
+* View
+* Delete
+* Copy
+* Share
+
+Also includes a **search bar** to filter pastes.
+
+---
+
+## How It Works
+
+1. User creates a paste.
+2. The paste is stored in **Local Storage** as JSON.
+3. When the app loads, it reads pastes from Local Storage.
+4. Users can manage pastes without needing a backend or database.
